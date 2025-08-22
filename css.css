@@ -1,0 +1,25 @@
+h1 {
+  text-align: center;
+}
+
+h2{
+  text-align: center;
+}
+.hoje {
+  color: darkred;
+}
+.amanha {
+  color: darkblue;
+}
+.trocarcor{
+  text-align: center;
+  color: seagreen;
+}
+a {
+  color: seagreen;
+  text-decoration: none;
+}
+p {
+  text-align: center;
+  font-size: 20px;
+}
